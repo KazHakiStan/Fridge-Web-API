@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Fridge-Web-API")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+0597d304b3eb759ff8c3b4f46258927b21ab6dad")]
 [assembly: System.Reflection.AssemblyProductAttribute("Fridge-Web-API")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Fridge-Web-API")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
