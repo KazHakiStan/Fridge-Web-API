@@ -1,5 +1,6 @@
 ﻿using Fridge_Web_API.Data;
 using Fridge_Web_API.Model;
+using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.EntityFrameworkCore;
 
@@ -38,10 +39,11 @@ namespace Fridge_Web_API.Controller
             return products.Any() ? Ok(products) : NotFound("No products found for this fridge");
         }
 
+        [Authorize(Roles = "Admin")]
         [HttpPost("{id}/products")]
         public async Task<IActionResult> AddProductToFridge(Guid id, [FromBody] FridgeProduct fridgeProduct)
         {
-            if (!await _context.FridgeProducts.AnyAsync(f => f.Id == id)) return NotFound("Fridge not found");
+            if (!await _context.Fridges.AnyAsync(f => f.Id == id)) return NotFound("Fridge not found");
 
             fridgeProduct.Id = Guid.NewGuid();
             fridgeProduct.FridgeId = id;
